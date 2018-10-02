@@ -1,0 +1,5 @@
+Welcome to the ccawmunity wiki!
+
+This project is a bot for our matrix server. It is meant to be newbie friendly. We want anyone to be able to make commands.
+
+To create your own command, see [how to make a command](creating_a_new_command).

@@ -25,7 +25,7 @@ Example:
 Simple constructor in which you should set the above attributes.
 
 ### `run(event_pack: EventPackage)`
-This is where you define what your custom command does. This method must return a string, which is what gets sent to the room. `event_pack` contains information about the event that triggered this command such as the message body and the message sender. See [Package: eventpackage]().
+This is where you define what your custom command does. This method must return a string, which is what gets sent to the room. `event_pack` contains information about the event that triggered this command such as the message body and the message sender. See [Package: eventpackage](https://github.com/ccowmu/ccawmunity/wiki/Package:-eventpackage).
 
 ## Usage:
 

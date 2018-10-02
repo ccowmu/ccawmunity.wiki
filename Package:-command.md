@@ -38,4 +38,4 @@ Returns `str(self.last_updated)`
 
 ## Usage:
 
-You should never directly instantiate this class. This class is used only as a base class for custom commands. See [Package: commands]().
+You should never directly instantiate this class. This class is used only as a base class for custom commands. See [Package: commands](https://github.com/ccowmu/ccawmunity/wiki/Package:-commands).
